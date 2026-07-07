@@ -1,0 +1,6 @@
+# The workshop code itself uses only the Python standard library (json, re) --
+# there are no third-party runtime dependencies.
+#
+# The single requirement is a Jupyter kernel to execute the notebook.
+# In VS Code / JupyterLab this provides the "Run cell" capability.
+ipykernel==7.3.0
